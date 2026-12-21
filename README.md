@@ -85,6 +85,8 @@ apb_pwm_controller/
   5. **Polarity Inversion:** Verifies active-low output inversion (`CTRL.POL = 1`).
 * **FPGA Synthesis (`Yosys synth_xilinx`):** Synthesizes cleanly to Xilinx FPGA primitives (LUTs, FDCE/FDRE flip-flops, CARRY4 chains) with `check -assert` passing and **zero inferred latches**.
 
+![Multi-Channel PWM Waveform](docs/waveform.png)
+
 ### Running Locally (Windows OSS CAD Suite)
 ```cmd
 cd sim
