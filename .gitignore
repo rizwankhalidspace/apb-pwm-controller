@@ -2,3 +2,4 @@ sim/obj_dir/
 sim/*.vcd
 sim/*.vvp
 sim/*.log
+sw/*.exe
